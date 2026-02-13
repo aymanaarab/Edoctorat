@@ -1,0 +1,79 @@
+//Auth apis : 
+1- POST /api/token/
+Type de retour: ResponseEntity<TokenResponse>
+
+2-POST /api/login_scolarite/
+Type de retour: ResponseEntity<UserInfo>
+
+3-POST /api/verify-is-prof/
+Type de retour: ResponseEntity<?>
+
+4-POST /api/verify-is-dpole/
+Type de retour: ResponseEntity<?>
+
+5-GET /api/get-user-info/
+Type de retour: ResponseEntity<UserInfoResponse>
+
+6-POST /api/token/refresh/
+Type de retour: ResponseEntity<TokenResponse>
+
+//Candidat apis :
+
+1-GET /api/candidat-info/
+Type de retour: ResponseEntity<CandidatDTO>
+
+2-GET /api/get-candidat-profile/{id}/
+Type de retour: ResponseEntity<CandidatDTO>
+
+3-PUT /api/candidat-info/
+Type de retour: ResponseEntity<CandidatDTO>
+
+
+//Professor apis 
+
+1-GET /api/formation-doctorale/
+Type de retour: ResponseEntity<List<FormationDoctorale>>
+
+
+2-GET /api/get-professeurs/
+Type de retour: ResponseEntity<ProfesseurResponseDTO>
+
+
+3-GET /api/sujets
+Type de retour: ResponseEntity<List<Sujet>>
+
+
+4-GET /api/sujets/{id}
+Type de retour: ResponseEntity<Sujet>
+
+5-POST /api/sujets
+Type de retour: ResponseEntity<Sujet>
+
+6-DELETE /api/sujets/{id}
+Type de retour: ResponseEntity<Void>
+
+7-PUT /api/sujets/{id}
+Type de retour: ResponseEntity<Sujet>
+
+8-GET /api/participant
+Type de retour: ResponseEntity<List<Postuler>>
+
+9-GET /api/examiner
+Type de retour: ResponseEntity<List<Inscription>>
+
+10-GET /api/inscrits
+Type de retour: ResponseEntity<List<Inscription>>
+
+
+
+//Registration apis 
+
+1-POST /api/confirm-email/
+Type de retour: ResponseEntity<?>
+
+
+2-POST /api/verify-token/
+Type de retour: ResponseEntity<PreRegistrationDTO>
+
+3-POST /api/register/candidat/
+Type de retour: ResponseEntity<?>
